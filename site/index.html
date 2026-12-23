@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DeployMate is a hands-on DevOps and CI/CD learning project for Git, GitHub Actions, and AWS deployment concepts.">
+  <meta name="theme-color" content="#10172a">
+  <title>DeployMate | DevOps Delivery Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home"><span class="brand-mark">D<span>.</span></span><span>deploymate<small>DELIVERY LAB</small></span></a>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span> Overview</a>
+        <a class="nav-link" href="#pipeline"><span class="nav-icon">⑂</span> Pipeline</a>
+        <a class="nav-link" href="#git-lab"><span class="nav-icon">⌘</span> Git lab</a>
+        <a class="nav-link" href="#aws"><span class="nav-icon">☁</span> AWS architecture</a>
+        <a class="nav-link" href="#checklist"><span class="nav-icon">☑</span> Learning tracker</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note">
+          <span class="note-star">✦</span>
+          <strong>Build with confidence.</strong>
+          <p>Make every change traceable, testable, and ready to release.</p>
+        </div>
+        <div class="user-chip"><span class="user-avatar">M6</span><span><b>Module 06</b><small>Codomax Digital</small></span></div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="home">
+      <header class="topbar">
+        <div class="breadcrumbs">Workspace <span>/</span> <b>Overview</b></div>
+        <div class="top-actions">
+          <span class="module-pill"><i></i> INTERNSHIP PROJECT</span>
+          <button class="icon-button" id="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">◐</button>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> CODOMAX DIGITAL · MODULE 06</div>
+          <h1>From commit<br>to <em>confidence.</em></h1>
+          <p class="hero-description">A hands-on DevOps lab exploring version control, automated quality checks, and reliable software delivery.</p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#pipeline">Explore the pipeline <span>↗</span></a>
+            <a class="button button-secondary" href="#git-lab">Open Git lab</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-label="Illustration of a software delivery pipeline">
+          <div class="visual-glow"></div>
+          <div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div>
+          <div class="visual-core"><span>↗</span><small>SHIP IT</small></div>
+          <div class="float-card float-commit"><span class="mini-icon purple">⑂</span><span><b>Commit</b><small>Source updated</small></span></div>
+          <div class="float-card float-check"><span class="mini-icon green">✓</span><span><b>Checks passed</b><small>Quality gate</small></span></div>
+          <div class="float-card float-release"><span class="mini-icon blue">◎</span><span><b>Release</b><small>Ready to publish</small></span></div>
+        </div>
+      </section>
+
+      <section class="stats-grid" aria-label="Project capabilities">
+        <article class="stat-card"><div class="stat-top"><span>Pipeline stages</span><span class="stat-icon purple-bg">⑂</span></div><strong>04</strong><small>Source · Build · Test · Deploy</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Quality checks</span><span class="stat-icon green-bg">✓</span></div><strong>05</strong><small>Automated project tests</small></article>
+        <article class="stat-card"><div class="stat-top"><span>Delivery target</span><span class="stat-icon blue-bg">↗</span></div><strong>Pages</strong><small>GitHub Pages static hosting</small></article>
+        <article class="stat-card"><div class="stat-top"><span>AWS services studied</span><span class="stat-icon orange-bg">☁</span></div><strong>04</strong><small>Pipeline · Build · Deploy · S3</small></article>
+      </section>
+
+      <section class="content-panel" id="pipeline">
+        <div class="panel-heading">
+          <div><div class="eyebrow">01 / DELIVERY WORKFLOW</div><h2>How code reaches production</h2><p>Each stage has a purpose. A failed quality gate stops the release path.</p></div>
+          <span class="blue-outline-pill"><span class="pulse-dot"></span> Workflow blueprint</span>
+        </div>
+        <div class="pipeline-track">
+          <article class="pipeline-stage">
+            <div class="stage-head"><span class="stage-icon source-icon">⑂</span><span class="stage-number">STAGE 01</span></div>
+            <div class="stage-type">SOURCE CONTROL</div><h3>Commit code</h3>
+            <p>Developers create changes, commit snapshots, and push a branch to GitHub.</p>
+            <div class="stage-footer"><span class="tiny-dot purple-dot"></span> Git + GitHub</div>
+          </article>
+          <div class="track-arrow">→</div>
+          <article class="pipeline-stage">
+            <div class="stage-head"><span class="stage-icon build-icon">⚙</span><span class="stage-number">STAGE 02</span></div>
+            <div class="stage-type">CONTINUOUS INTEGRATION</div><h3>Build & validate</h3>
+            <p>The workflow checks the project and prepares the files needed for release.</p>
+            <div class="stage-footer"><span class="tiny-dot orange-dot"></span> GitHub Actions</div>
+          </article>
+          <div class="track-arrow">→</div>
+          <article class="pipeline-stage">
+            <div class="stage-head"><span class="stage-icon test-icon">✓</span><span class="stage-number">STAGE 03</span></div>
+            <div class="stage-type">QUALITY GATE</div><h3>Run tests</h3>
+            <p>Automated tests verify required files, page structure, and project behavior.</p>
+            <div class="stage-footer"><span class="tiny-dot green-dot"></span> Node.js test runner</div>
+          </article>
+          <div class="track-arrow">→</div>
+          <article class="pipeline-stage">
+            <div class="stage-head"><span class="stage-icon deploy-icon">↗</span><span class="stage-number">STAGE 04</span></div>
+            <div class="stage-type">CONTINUOUS DEPLOYMENT</div><h3>Publish site</h3>
+            <p>After CI succeeds on main, GitHub Actions publishes the static website.</p>
+            <div class="stage-footer"><span class="tiny-dot blue-dot"></span> GitHub Pages</div>
+          </article>
+        </div>
+        <div class="pipeline-footnote"><span>ⓘ</span><span>This diagram explains the configured workflow. For actual run status, open the repository's <b>Actions</b> tab.</span></div>
+      </section>
+
+      <section class="two-column">
+        <article class="content-panel" id="git-lab">
+          <div class="eyebrow">02 / HANDS-ON PRACTICE</div><h2>Git command lab</h2><p class="panel-subtitle">A practical sequence for making and sharing a code change.</p>
+          <div class="command-list">
+            <div class="command-row"><code>git status</code><span>Inspect your working tree</span><button class="copy-one" data-copy="git status" aria-label="Copy git status">⧉</button></div>
+            <div class="command-row"><code>git switch -c feature/update</code><span>Create a feature branch</span><button class="copy-one" data-copy="git switch -c feature/update" aria-label="Copy branch command">⧉</button></div>
+            <div class="command-row"><code>git add .</code><span>Stage selected changes</span><button class="copy-one" data-copy="git add ." aria-label="Copy git add">⧉</button></div>
+            <div class="command-row"><code>git commit -m "Update page"</code><span>Save a commit snapshot</span><button class="copy-one" data-copy='git commit -m "Update page"' aria-label="Copy commit command">⧉</button></div>
+            <div class="command-row"><code>git push -u origin feature/update</code><span>Publish your branch</span><button class="copy-one" data-copy="git push -u origin feature/update" aria-label="Copy push command">⧉</button></div>
+          </div>
+          <button class="button button-secondary copy-all" id="copy-all">Copy all commands <span>⧉</span></button>
+        </article>
+
+        <article class="content-panel" id="aws">
+          <div class="eyebrow">03 / AWS SERVICE MAPPING</div><h2>Understand the AWS equivalent</h2><p class="panel-subtitle">The AWS-native services that solve similar delivery problems.</p>
+          <div class="aws-service"><span class="aws-icon pipeline-aws">⇢</span><div><b>AWS CodePipeline</b><small>Orchestrates source, build, test, and deploy stages.</small></div><span class="service-tag">ORCHESTRATE</span></div>
+          <div class="aws-service"><span class="aws-icon build-aws">⚙</span><div><b>AWS CodeBuild</b><small>Runs build commands and automated tests.</small></div><span class="service-tag">BUILD</span></div>
+          <div class="aws-service"><span class="aws-icon deploy-aws">↗</span><div><b>AWS CodeDeploy</b><small>Automates application deployments to supported targets.</small></div><span class="service-tag">DEPLOY</span></div>
+          <div class="aws-service"><span class="aws-icon s3-aws">▦</span><div><b>Amazon S3</b><small>Stores static website files and pipeline artifacts.</small></div><span class="service-tag">STORAGE</span></div>
+          <div class="honesty-note"><b>Learning environment</b><span>Working pipeline: GitHub Actions → GitHub Pages. AWS services above are documented architecture concepts, not claimed deployments.</span></div>
+        </article>
+      </section>
+
+      <section class="content-panel tracker-panel" id="checklist">
+        <div class="panel-heading tracker-heading"><div><div class="eyebrow">04 / MODULE OBJECTIVES</div><h2>Learning objective tracker</h2><p>Track your own progress through the six official Module 06 objectives.</p></div><div class="progress-box"><strong id="progress-count">0/6</strong><div class="progress-bar"><span id="progress-fill"></span></div><small>Objectives completed</small></div></div>
+        <div class="objective-list">
+          <label class="objective"><input type="checkbox" data-objective="1"><span class="objective-number">01</span><span><b>Git and GitHub fundamentals</b><small>Repository, clone, commit, push, pull and collaboration.</small></span></label>
+          <label class="objective"><input type="checkbox" data-objective="2"><span class="objective-number">02</span><span><b>Version control</b><small>Working tree, staging, commits, branches, merges and pull requests.</small></span></label>
+          <label class="objective"><input type="checkbox" data-objective="3"><span class="objective-number">03</span><span><b>Continuous Integration and Continuous Deployment</b><small>Automated validation, quality gates and release automation.</small></span></label>
+          <label class="objective"><input type="checkbox" data-objective="4"><span class="objective-number">04</span><span><b>AWS CI/CD concepts</b><small>CodePipeline, CodeBuild, CodeDeploy, S3 and IAM roles.</small></span></label>
+          <label class="objective"><input type="checkbox" data-objective="5"><span class="objective-number">05</span><span><b>Create a basic deployment pipeline</b><small>Configure a GitHub Actions CI/CD workflow and Pages deployment.</small></span></label>
+          <label class="objective"><input type="checkbox" data-objective="6"><span class="objective-number">06</span><span><b>Document the deployment workflow</b><small>Explain triggers, stages, permissions, verification and rollback.</small></span></label>
+        </div>
+        <div class="tracker-foot"><span>Progress is saved in this browser on this device.</span><button id="reset-progress" class="text-button">Reset tracker</button></div>
+      </section>
+
+      <footer class="footer"><span><i></i> DeployMate · DevOps Delivery Lab</span><span>BUILT FOR CODOMAX DIGITAL · MODULE 06</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
